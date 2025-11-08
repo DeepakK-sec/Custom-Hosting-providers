@@ -1,0 +1,105 @@
+
+🌐 Free & Developer-Friendly Hosting
+GitHub Pages – Free hosting for static sites directly from a GitHub repo.
+
+GitLab Pages – Similar to GitHub Pages, integrates with GitLab CI/CD.
+
+Bitbucket Cloud Pages – Serve static content from Bitbucket repositories.
+
+Cloudflare Pages – Fast, globally distributed hosting with built-in CI/CD.
+
+Netlify – Free tier includes CI/CD, forms, redirects, and serverless functions.
+
+Vercel – Great for static and Jamstack projects, automatic builds from Git.
+
+Render – Free static site hosting with custom domains.
+
+Surge.sh – Simple command-line tool for deploying static sites.
+
+Fleek – Deploy static sites to IPFS and the decentralized web.
+
+Neocities – Retro-style web hosting, simple and free.
+
+☁️ Cloud Provider Hosting (Flexible/Scalable)
+Amazon S3 + CloudFront – Highly reliable, scalable static site hosting.
+
+Google Cloud Storage – Host static sites with global load balancing.
+
+Azure Static Web Apps – Microsoft’s serverless static hosting service.
+
+DigitalOcean Spaces + CDN – Easy to set up, scalable object storage.
+
+Linode Object Storage – S3-compatible static site hosting.
+
+Backblaze B2 Cloud Storage – Cheap and reliable static hosting.
+
+Vultr Object Storage – S3-compatible storage for hosting static assets.
+
+Wasabi Cloud Storage – Cost-effective S3 alternative for static sites.
+
+OVH Cloud Object Storage – Budget-friendly European option.
+
+Scaleway Object Storage – French cloud provider with S3-compatible API.
+
+🧩 Static Site Builders with Built-In Hosting
+Webflow – Visual web builder with built-in hosting.
+
+Wix (Static Export) – Create and export static pages.
+
+Framer – No-code design tool with instant hosting.
+
+Dorik – Simple no-code static site hosting.
+
+Carrd – Perfect for single-page static portfolios and landing pages.
+
+Versoly – Drag-and-drop builder for Jamstack static sites.
+
+TeleportHQ – Visual builder with exportable static code.
+
+Builder.io – Headless CMS + static hosting.
+
+Hostman – Simple deployment for static sites.
+
+Popsy – Create simple one-page static sites instantly.
+
+🪶 Decentralized / Alternative Hosting
+IPFS (InterPlanetary File System) – Distributed web hosting.
+
+Fleek (IPFS-based) – Simplified IPFS static hosting.
+
+Arweave (Permaweb) – Permanent hosting for static files.
+
+Skynet (Sia) – Decentralized CDN for static content.
+
+Storj DCS – Host static assets on a decentralized network.
+
+Pinata – IPFS pinning service for static sites.
+
+Filebase – S3-compatible gateway to IPFS.
+
+Deta Space – Free personal cloud, supports static site hosting.
+
+Akash Network – Decentralized compute marketplace, supports static hosting.
+
+Hypercore Protocol / Beaker Browser – Peer-to-peer site sharing.
+
+💼 Traditional & Miscellaneous Hosting Options
+Namecheap Static Hosting – Free with domain purchase.
+
+Google Firebase Hosting – Optimized for static + dynamic content.
+
+Heroku (Static Buildpack) – Deploy static apps with buildpacks.
+
+InfinityFree – Free static (and PHP) web hosting.
+
+000webhost – Basic free static hosting.
+
+ByetHost – Free static and dynamic hosting.
+
+AwardSpace – Small free tier, supports static sites.
+
+Pantheon (Front-end Sites) – Jamstack-compatible hosting.
+
+Strikingly – Quick one-page static sites.
+
+Tilda – Visual design platform with hosted publishing.
